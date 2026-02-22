@@ -2,7 +2,7 @@
 @section('content')
     <h4 class="mt-5">Data Admin</h4>
     <a href="{{ route('admin.create') }}" type="button" class="btn btn-success rounded-3">Tambah Data</a>
-    <a href="{{ route('admin.create') }}" type="button" class="btn btn-success rounded-3">Data Trash</a>
+    <a href="{{ route('admin.trash') }}" class="btn btn-warning">Lihat Trash</a>
     @if ($message = Session::get('success'))
         <div class="alert alert-success mt-3" role="alert">
             {{ $message }}
