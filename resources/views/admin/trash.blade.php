@@ -40,10 +40,10 @@
                 <td>{{ $data->username }}</td>
                 <td>
                     <button type="button" class="btn btn-primary" data-bs-toggle="modal"
-                        data-bs-target="#hapusModal{{ $data->id_admin }}">
+                        data-bs-target="#undoModal{{ $data->id_admin }}">
                         Undo
                     </button>
-                    <div class="modal fade" id="hapusModal{{ $data->id_admin }}" tabindex="-1"
+                    <div class="modal fade" id="undoModal{{ $data->id_admin }}" tabindex="-1"
                         aria-labelledby="hapusModalLabel" aria-hidden="true">
                         <div class="modal-dialog">
                             <div class="modal-content">
@@ -55,7 +55,7 @@
                                 <form action="{{ route('admin.restore', $data->id_admin) }}" method="POST" style="display:inline;">                                    @csrf
                                     <div class="modal-body">
                                         Apakah anda yakin ingin
-                                        Mengembalikan data ini?
+                                        Mengembalikan data ini? 
                                     </div>
                                     <div class="modal-footer">
                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
@@ -83,7 +83,7 @@
                                     @csrf
                                     <div class="modal-body">
                                         Apakah anda yakin ingin
-                                        menghapus data ini?
+                                        menghapus data ini secara permanen?
                                     </div>
                                     <div class="modal-footer">
                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
